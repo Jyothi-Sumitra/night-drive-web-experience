@@ -1,49 +1,98 @@
-# The Night Drive — Concept Campaign Site
+# The Night Drive
 
-An unofficial, fan-made concept project inspired by the visual language of premium
-automotive brand websites. Built for design and portfolio purposes only.
+### A cinematic automotive campaign experience built with React.
 
-**Not affiliated with, endorsed by, or representing Mercedes-Benz AG.**
-All vehicle names, designs and specifications are fictional.
+> **The journey continues after dark.**
 
-## Stack
-- React 18 + Vite
-- Tailwind CSS
-- Framer Motion
+**Live Demo:** https://nightdrivecamp.netlify.app/
 
-## Getting started
-```
-npm install
-npm run dev
-```
-Then open the local URL Vite prints (usually http://localhost:5173).
+---
 
-To build for production:
-```
-npm run build
-npm run preview
-```
+## About
 
-## Structure
-```
+**The Night Drive** is an unofficial automotive campaign concept inspired by the visual language of premium automotive websites.
+
+The project focuses on creating a cinematic, interactive web experience rather than a traditional landing page.
+
+It combines large-scale visual storytelling, smooth motion, interactive sections, and responsive design to create the feeling of exploring a luxury automotive campaign.
+
+> This is an unofficial concept project created for learning and portfolio purposes. It is not affiliated with, endorsed by, or representing Mercedes-Benz AG.
+
+---
+
+## ✨ Highlights
+
+- Cinematic full-screen hero experience
+- Scroll-based animations and transitions
+- Interactive vehicle configurator
+- Animated performance statistics
+- Interactive ambient-light experience
+- Parallax city and vehicle movement
+- Responsive design for desktop, tablet, and mobile
+- Reduced-motion support for accessibility
+- Subtle hidden interaction for users who explore the experience
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Component-based UI |
+| Vite | Development and build tooling |
+| Tailwind CSS | Styling and responsive layouts |
+| Framer Motion | Animations and interactions |
+| JavaScript | Application logic |
+
+---
+
+## 🎬 Experience
+
+### Hero
+
+A cinematic introduction to the campaign with large editorial typography, atmospheric imagery, and subtle motion.
+
+### Vehicle Experience
+
+The vehicle is presented through large visual sections focused on design, performance, technology, and interior experience.
+
+### Interactive Configurator
+
+Users can customize different aspects of the vehicle experience, including:
+
+- Exterior colour
+- Wheel style
+- Interior theme
+- Ambient lighting
+
+### Night Drive
+
+The campaign moves into a new chapter with a cinematic night-drive sequence set against a city skyline.
+
+---
+
+## 📁 Project Structure
+
+```text
 src/
-  components/     one component per section (Nav, Hero, VehicleIntro, TechStats,
-                   InteriorSection, Configurator, ParisSection, Footer)
-                   plus shared visuals (CarSVG, NightCity, LightRail, LightStreaks, Reveal)
-  data/           constants.js — exterior colours, wheel styles, ambient light moods
-  hooks/          useCountUp.js — scroll-triggered animated counters
-  App.jsx         page composition + shared configurator/ambient state
-```
-
-## Notes
-- `src/data/photos.js` centralizes all imagery: free, commercial-use night
-  photography sourced from Unsplash (Unsplash License — no attribution
-  required, credited in the footer anyway). Swap these URLs for your own
-  licensed assets in production; nothing else in the code needs to change.
-- The configurator can't recolor a photograph the way it could an
-  illustration, so exterior colour changes are applied as a live tint over a
-  grayscale base photo (`mix-blend-mode: color`) rather than swapping in
-  different real cars.
-- There is one small, hidden interaction on the site — it doesn't affect the
-  core experience and isn't documented here on purpose.
-- Respects `prefers-reduced-motion`.
+├── components/
+│   ├── Nav.jsx
+│   ├── Hero.jsx
+│   ├── VehicleIntro.jsx
+│   ├── TechStats.jsx
+│   ├── InteriorSection.jsx
+│   ├── Configurator.jsx
+│   ├── ParisSection.jsx
+│   ├── Footer.jsx
+│   └── shared animation components
+│
+├── data/
+│   ├── constants.js
+│   └── photos.js
+│
+├── hooks/
+│   └── useCountUp.js
+│
+├── App.jsx
+├── index.css
+└── main.jsx
